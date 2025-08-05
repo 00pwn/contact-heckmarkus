@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Markus Heck
+TEL;TYPE=CELL:+436648173910
+EMAIL:markus.heck@pwn.at
+ORG:Markus Heck
+ADR:;;Kalsdorfer Straße 39;Feldkirchen bei Graz;;A-8073;Österreich
+PHOTO;ENCODING=b;TYPE=PNG:
+END:VCARD
